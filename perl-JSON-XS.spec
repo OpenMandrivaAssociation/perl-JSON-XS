@@ -3,11 +3,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	4.04
-Release:	6
+Release:	7
 Summary:	JSON (JavaScript Object Notation) serialization
 License:	GPL+ or Artistic
 Group:		Development/Perl
-URL:		https://search.cpan.org/dist/%{upstream_name}/
+URL:		https://metacpan.org/dist/JSON-XS
 Source0:	http://www.cpan.org/modules/by-module/JSON/JSON-XS-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	perl(CGI)
